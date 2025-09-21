@@ -1,0 +1,47 @@
+/* Grundtema */
+:root{
+  --bg:#0b1220; --card:#0f1830; --text:#eaf2ff; --muted:#9fb3c8; --border:#213357; --accent:#67e8f9; --accent2:#a78bfa;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0; font-family:ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+  color:var(--text);
+  background: radial-gradient(1200px 600px at 80% -10%, #1d2a48 0%, #0b1220 40%, #060a14 80%);
+}
+.wrap{position:relative; min-height:100vh; display:flex; flex-direction:column}
+
+/* Header */
+.site{padding:2.2rem clamp(1rem,3vw,2rem) 1rem}
+.title{display:flex; align-items:center; gap:.7rem}
+.spark{width:14px; height:14px; border-radius:50%; background:radial-gradient(circle at 30% 30%, #fff, #fff0 55%), var(--accent2); box-shadow:0 0 14px 4px #a78bfa55}
+h1{font-size:clamp(2rem,4vw,2.8rem); margin:.2rem 0 0}
+.subtitle{color:var(--muted); margin-top:.35rem; font-size:1.2rem}
+
+/* Layout */
+.container{padding:0 clamp(1rem,3vw,2rem) 2rem; display:flex; flex-direction:column; flex:1}
+.lead .intro{font-size:1.1rem; max-width:70ch; line-height:1.6}
+
+/* Kort */
+.cards{display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); margin-top:1rem}
+.card{background:linear-gradient(180deg,#0f1830 0%, #0c1428 100%); border:1px solid var(--border); border-radius:14px; padding:1rem}
+.card h2{margin:.2rem 0 .5rem}
+.card p{margin:.2rem 0 .8rem; color:#cfe2ff}
+.btn{display:inline-block; padding:.55rem .8rem; border-radius:10px; border:1px solid #2a416a; text-decoration:none; color:var(--text); background:linear-gradient(180deg, var(--accent2), #7c5df0); box-shadow:0 0 12px 2px #a78bfa44}
+.btn:hover{filter:brightness(1.05)}
+.btn:focus-visible{outline:2px solid var(--accent); outline-offset:4px}
+
+/* Pager */
+.pager{display:flex; justify-content:space-between; gap:1rem; margin:1.4rem 0 .6rem}
+.pager a{width:64px; height:64px; border-radius:999px; display:grid; place-items:center; text-decoration:none; color:var(--text); border:1px solid var(--border); background:rgba(255,255,255,.02)}
+.pager a:hover{border-color:#2e3f69}
+.pager a:focus-visible{outline:2px solid #2e3f69; outline-offset:4px}
+.pager .arrow{font-weight:800; font-size:1.3rem}
+
+/* Innehållstyper */
+.content{width:min(1000px,95vw); margin:0 auto}
+.content h2{margin:1.2rem 0 .4rem}
+.content p{line-height:1.7; color:#d9e6ff}
+.content ul{line-height:1.7}
+.code{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace; background:#0e162a; border:1px solid #263b66; border-radius:10px; padding:.8rem; color:#cfe2ff}
+

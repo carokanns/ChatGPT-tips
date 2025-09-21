@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ChatGPT‑tips – Promptteknik</title>
+  <link rel="stylesheet" href="tips.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <div class="title">
+        <div class="spark" aria-hidden="true"></div>
+        <div>
+          <h1>Promptteknik</h1>
+          <div class="subtitle">Ramar och mönster som fungerar</div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container content">
+      <h2>Grundram: ROLL → MÅL → KONTRAINT → FORMAT</h2>
+      <ul>
+        <li><strong>Roll:</strong> Vilken expert ska modellen vara?</li>
+        <li><strong>Mål:</strong> Vad ska uppnås?</li>
+        <li><strong>Kontraint:</strong> Stil, längd, källor, teknik, ton.</li>
+        <li><strong>Format:</strong> Exakt hur svaret ska levereras.</li>
+      </ul>
+
+      <h2>Exempel</h2>
+      <pre class="code"><code>Du är en teknisk redaktör.
+Mål: Förklara skillnaden mellan cache och buffer för juniora utvecklare.
+Kontraint: Max 8 meningar, neutralt tonläge, med ett kort exempel.
+Format: Punktlista med rubrik + 4–6 punkter.</code></pre>
+
+      <h2>Iterera</h2>
+      <ul>
+        <li>Be om en förbättrad version: ”Förtydliga punkt 3 och lägg till en analogi.”</li>
+        <li>Begränsa: ”Svara endast med kod och korta kommentarer.”</li>
+        <li>Verktyg: ”Visa först en plan. Vänta på OK innan implementation.”</li>
+      </ul>
+
+      <nav class="pager">
+        <a id="prevBtn" class="prev" href="#" aria-label="Föregående" title="Föregående"><span class="arrow">←</span></a>
+        <a id="nextBtn" class="next" href="#" aria-label="Nästa" title="Nästa"><span class="arrow">→</span></a>
+      </nav>
+    </main>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
+
